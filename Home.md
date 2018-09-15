@@ -5,3 +5,5 @@
 主要功能介绍请直接看：[http://www.mcbbs.net/thread-819800-1-1.html](http://www.mcbbs.net/thread-819800-1-1.html)
 
 本 Wiki 只解答安装和使用中的常见问题。
+
+PHPMC 7 只有每个大版本更新的时候才会发布 Release，例如 7.2 / 7.3，小版本更新可以直接通过设置里一键更新。
